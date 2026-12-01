@@ -1,17 +1,44 @@
 # modul1314_haris
 
-A new Flutter project.
+# MODUL 13 dan 14 – FLUTTER
 
-## Getting Started
+Dokumentasi Praktikum Flutter
 
-This project is a starting point for a Flutter application.
+## 1. Stateless Widget
 
-A few resources to get you started if this is your first Flutter project:
+**Screenshot:**
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Stateless Widget](screenshots/stateles.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 2. Stateful Widget
+
+**Screenshot:**
+
+![Stateful Widget](screenshots/stateful.png)
+
+## 3. Latihan 1
+
+**Screenshot:**
+
+![Latihan 1](screenshots/latihan1.png)
+
+
+## 4. Latihan 2
+
+**Screenshot:**
+
+![Latihan 1](screenshots/latihan2.png)
+
+## 4. Komponen
+
+**Screenshot:**
+
+![scanfold](screenshots/scanfold.png)
+![container](screenshots/container.png)
+![decoration container](screenshots/decContainer.png)
+![shadow](screenshots/shadow.png)
+![center](screenshots/center.png)
+![Row](screenshots/row.png)
+
+---
+
